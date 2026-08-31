@@ -1,5 +1,10 @@
 # CyberSecuity_Learning_UI
 
+![JavaScript](https://img.shields.io/badge/JavaScript-ES%20Modules-F7DF1E?logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 Interactive browser-based learning workbench for automotive embedded cybersecurity flows.
 
 This project presents security concepts as synchronized:
@@ -48,7 +53,20 @@ Platform options:
 
 No build system or framework is required.
 
-## Local Run
+## Screenshots
+
+<!-- TODO: Add screenshots of the app here (e.g., Internal Flow, Security Controls, Failure & Recovery views). -->
+
+## Getting Started
+
+This is a fully static site with no `package.json` and no build step.
+
+### Prerequisites
+
+- A modern web browser
+- Python 3 (or any static file server) to serve the files locally
+
+### Local Run
 
 Because the app uses ES modules, run it from a local web server (recommended) instead of opening the file directly.
 
@@ -60,4 +78,6 @@ python3 -m http.server 8080
 Then open:
 - http://localhost:8080
 
-This project is licensed under the MIT License. See `LICENSE` for details.
+## License
+
+This project is licensed under the MIT License. See [LICENSE](./LICENSE) for details.
